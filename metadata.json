@@ -1,0 +1,6 @@
+{
+  "name": "Sonic Reverse",
+  "description": "Reverse audio and video player with real-time pitch, speed controls, and multiple high-quality export options.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
